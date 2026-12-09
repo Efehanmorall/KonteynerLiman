@@ -18,7 +18,7 @@ Liman ve gümrük sahalarına giriş yapan konteynerlerin yük tiplerine (Standa
 ## Proje Ekibi
 - **Efehan Moral** — Proje Yöneticisi, Çekirdek Mimari, GitHub & LinkedIn Süreci
 - **Nisa Çiloğlu** — Arayüz (GUI) Tasarımı ve Dokümantasyon
-- **Yiğit [Soyadı]** — Servis Entegrasyonu, Hata Yönetimi (`try-catch`) ve Test
+- **Yiğit Eymen Menekşe** — Servis Entegrasyonu, Hata Yönetimi (`try-catch`) ve Test
 
 ## Yapay Zekâ ve Geliştirici Araçları Kullanımı
 Projenin tasarım prototipleme, mimari planlama ve dokümantasyon süreçlerinde üretken yapay zekâ araçlarından destekleyici asistan olarak yararlanılmıştır.
